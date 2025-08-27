@@ -1,0 +1,1 @@
+Ceci est un prototype d'apprentissage et non un travail fini. Il crée avec Pygame Zero. Conseil : couper le son.
